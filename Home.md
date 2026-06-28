@@ -1,4 +1,5 @@
 **### What you will need**
+
 To be able to use the character controller you will need:
 
 > 1. A Unity capsule as player with a Character Controller component attached to it.
