@@ -16,10 +16,11 @@ To be able to use the character controller you will need:
 3. Click "Play" and test everything out, then adjust the values according to your wishes (see how below).
 
 ## Adjusting the movement
-hello.
+
 
 ## Adjusting the jumping and double-jumping
-hello.
+<img width="427" height="78" alt="image" src="https://github.com/user-attachments/assets/3fb21f71-bf12-4f97-aa5a-6228744fec08" />
+Assign the values of walking/running speed according to desire and relative to the size of your map. Use "Enable Running" to enable/disable the ability to run.
 
 ## Adjusting the dashing
 hello.
