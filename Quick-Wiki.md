@@ -19,7 +19,7 @@ To be able to use the character controller you will need:
 
 
 ## Adjusting the jumping and double-jumping
-<img width="427" height="78" alt="image" src="https://github.com/user-attachments/assets/3fb21f71-bf12-4f97-aa5a-6228744fec08" />
+<img width="427" height="78" alt="image" src="https://github.com/user-attachments/assets/3fb21f71-bf12-4f97-aa5a-6228744fec08" /> \n
 Assign the values of walking/running speed according to desire and relative to the size of your map. Use "Enable Running" to enable/disable the ability to run.
 
 ## Adjusting the dashing
