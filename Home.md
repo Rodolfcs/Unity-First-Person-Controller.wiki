@@ -1,5 +1,7 @@
-Welcome to the Unity-First-Person-controller wiki!
- sigmasdada
+**### What you will need**
+To be able to use the character controller you will need:
 
-<img width="165" height="96" alt="image" src="https://github.com/user-attachments/assets/82cae4d0-842d-4e42-a673-c9c16486f400" />
-This image shows that.
+> 1. A Unity capsule as player with a Character Controller component attached to it.
+> 2. A Camera attached to the Player as a child.
+> 3. Set the Player (and it's children) to its own layer and have the Camera ignore that layer.
+> 4. Enable Unity's old input method.
