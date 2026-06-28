@@ -1,4 +1,4 @@
-**### What you will need**
+### What you will need
 
 To be able to use the character controller you will need:
 
