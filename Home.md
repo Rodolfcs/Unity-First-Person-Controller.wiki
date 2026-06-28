@@ -1,4 +1,4 @@
-### What you will need
+# What you will need
 
 To be able to use the character controller you will need:
 
@@ -8,7 +8,7 @@ To be able to use the character controller you will need:
 > 4. Enable Unity's old input method.
 
 ***
-### Setting everything up
+# Setting everything up
 
 1. Attach the 'PlayerMovement' and 'Bobbing' C# files to the Player.
 2. Attach the 'CameraMovement' C# file to the Camera.
