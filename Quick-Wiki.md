@@ -40,7 +40,18 @@ Adjust the values of "Dash Speed" and "Dashing Distance" based on desire for how
 Dashing currently can only be done once. It is designed for you to be able to reset the ability either via time or pick-ups. The dashing ability is activated by "Q".
 
 ## Adjusting the bobbing
-hello.
+<img width="482" height="150" alt="image" src="https://github.com/user-attachments/assets/a389be4a-6778-4038-87f9-f01f69b08785" />
+
+### Adjusting the camera side tilt effect
+"Max Camera Tilt Angle" is the maximum angle at which the camera will turn (sway) when the player moves sideways.
+
+"Camera Tilt Speed" is the speed at which the camera reaches that max tilt angle and also recovers from it after the player stops moving sideways.
+
+### Adjusting the bobbing effect
+<img width="255" height="412" alt="image" src="https://github.com/user-attachments/assets/8206ebfa-b41a-48df-964c-880c10d36d96" />
+<img width="478" height="23" alt="image" src="https://github.com/user-attachments/assets/16877e57-00b9-4c54-9e0b-cdd80cc869fa" />
+
+"Camera Body Offset" is the cameras y-position as a child of the player. First manually adjust the camera on the player to an elevation you desire, then set "Camera Body Offset" as the cameras y-position.
 
 ## Adjusting the sound effects.
 hello.
