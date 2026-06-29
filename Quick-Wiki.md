@@ -8,7 +8,7 @@ To be able to use the character controller you will need:
 4. Enable Unity's old input method.
 
 ***
-***
+
 # Setting everything up
 
 1. Attach the 'PlayerMovement' C# file to the Player.
@@ -52,6 +52,10 @@ Dashing currently can only be done once. It is designed for you to be able to re
 <img width="478" height="23" alt="image" src="https://github.com/user-attachments/assets/16877e57-00b9-4c54-9e0b-cdd80cc869fa" />
 
 "Camera Body Offset" is the cameras y-position as a child of the player. First manually adjust the camera on the player to an elevation you desire, then set "Camera Body Offset" as the cameras y-position.
+
+"X/Y Bobbing Distance Multiplier" assign the size of the infinity-sign-path that the camera will move in (that generates the bobbing effect). See image below.
+<img width="478" height="23" alt="image" src="https://github.com/user-attachments/assets/1b57ad1f-1879-4605-8a50-b4462b68e00c" />
+
 
 ## Adjusting the sound effects.
 hello.
