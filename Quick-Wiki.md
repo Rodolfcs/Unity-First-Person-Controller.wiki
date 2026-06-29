@@ -54,7 +54,8 @@ Dashing currently can only be done once. It is designed for you to be able to re
 "Camera Body Offset" is the cameras y-position as a child of the player. First manually adjust the camera on the player to an elevation you desire, then set "Camera Body Offset" as the cameras y-position.
 
 "X/Y Bobbing Distance Multiplier" assign the size of the infinity-sign-path that the camera will move in (that generates the bobbing effect). See image below.
-<img width="478" height="23" alt="image" src="https://github.com/user-attachments/assets/1b57ad1f-1879-4605-8a50-b4462b68e00c" />
+<img width="1536" height="1024" alt="infinigty" src="https://github.com/user-attachments/assets/673e2c33-140d-45fd-bcce-9aa9fdea021f" />
+
 
 
 ## Adjusting the sound effects.
