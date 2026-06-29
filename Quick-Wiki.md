@@ -69,7 +69,7 @@ _If you choose to have audio, you must assign audio for footsteps, jumping and d
 
 Use "Enable Sounds" to enable/disable sound effects (using different gameObjects with audioSources).
 
-Variables "Footstep Volume Min/Max" and "Footstep Speed Min/Max" affect the sound footsteps' sound effects. You can add one footstep sound effect or many more (to make it sound more natural).
+Variables "Footstep Volume Min/Max" and "Footstep Speed Min/Max" directly affect the footsteps' sound effects. You can add one footstep sound effect or many more (to make it sound more natural).
 
 The variable "Footstep Delay" decides the time between each time a footstep sound effect is triggered. It is very frame-rate dependent and also depends on how long your footsteps' sound effects are (just mess around with the values and see what sounds best).
 
