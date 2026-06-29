@@ -51,8 +51,7 @@ Dashing currently can only be done once. It is designed for you to be able to re
 
 ### Adjusting the bobbing effect
 <img width="255" height="412" alt="image" src="https://github.com/user-attachments/assets/8206ebfa-b41a-48df-964c-880c10d36d96" />
-
-
+<br>
 <img width="478" height="23" alt="image" src="https://github.com/user-attachments/assets/16877e57-00b9-4c54-9e0b-cdd80cc869fa" />
 
 "Camera Body Offset" is the cameras y-position as a child of the player. First manually adjust the camera on the player to an elevation you desire, then set "Camera Body Offset" as the cameras y-position.
