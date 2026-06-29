@@ -18,7 +18,9 @@ To be able to use the character controller you will need:
 ## Adjusting the movement
 <img width="427" height="78" alt="image" src="https://github.com/user-attachments/assets/3fb21f71-bf12-4f97-aa5a-6228744fec08" />
 
-Assign the values of walking/running speed according to desire and relative to the size of your map. Use "Enable Running" to enable/disable the ability to run.
+Assign the values of walking/running speed according to desire and relative to the size of your map.
+
+Use "Enable Running" to enable/disable the ability to run.
 
 ## Adjusting the jumping and double-jumping
 <img width="429" height="121" alt="image" src="https://github.com/user-attachments/assets/79fc58d4-e064-403d-823c-ffb2000f0453" />
@@ -49,12 +51,13 @@ Dashing currently can only be done once. It is designed for you to be able to re
 
 ### Adjusting the bobbing effect
 <img width="255" height="412" alt="image" src="https://github.com/user-attachments/assets/8206ebfa-b41a-48df-964c-880c10d36d96" />
+
 <img width="478" height="23" alt="image" src="https://github.com/user-attachments/assets/16877e57-00b9-4c54-9e0b-cdd80cc869fa" />
 
 "Camera Body Offset" is the cameras y-position as a child of the player. First manually adjust the camera on the player to an elevation you desire, then set "Camera Body Offset" as the cameras y-position.
 
 "X/Y Bobbing Distance Multiplier" assign the size of the infinity-sign-path that the camera will move in (that generates the bobbing effect). See image below.
-<img width="768" height="512" alt="infinigty" src="https://github.com/user-attachments/assets/673e2c33-140d-45fd-bcce-9aa9fdea021f" />
+<img width="384" height="256" alt="infinigty" src="https://github.com/user-attachments/assets/673e2c33-140d-45fd-bcce-9aa9fdea021f" />
 
 
 
