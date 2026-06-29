@@ -62,10 +62,10 @@ Dashing currently can only be done once. It is designed for you to be able to re
 
 
 
-## Adjusting the sound effects.
-<img width="483" height="271" alt="image" src="https://github.com/user-attachments/assets/d578e1a3-63bd-40a1-aff7-b3d881a28842" />
-
+## Adjusting the sound effects
 _If you choose to have audio, you must assign audio for footsteps, jumping and dashing._
+
+<img width="483" height="271" alt="image" src="https://github.com/user-attachments/assets/d578e1a3-63bd-40a1-aff7-b3d881a28842" />
 
 Use "Enable Sounds" to enable/disable sound effects (using different gameObjects with audioSources).
 
